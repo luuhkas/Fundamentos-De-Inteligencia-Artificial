@@ -15,6 +15,7 @@ Lucas Silva Maués - RA 2476878
 - [Lista 5 - Representação do Conhecimento e Raciocínio](Lista%205%20-%20Representacao%20do%20Conhecimento/) - paradigmas de representação, dedução, indução, abdução e analogia
 - [Lista 6 - Lógica Proposicional](Lista%206%20-%20Logica%20Proposicional/) - formalização, tabela-verdade e prova por regras de inferência
 - [Lista 7 - Lógica Proposicional e de Primeira Ordem](Lista%207%20-%20Logica%20Proposicional%20e%20Primeira%20Ordem/) - refutação, FNC, resolução e formalização com predicados e quantificadores
+- [Lista 8 - Sistemas Especialistas](Lista%208%20-%20Sistemas%20Especialistas/) - arquitetura, base de conhecimento, máquina de inferência e regras de produção no Expert Sinta
 
 ## Trabalhos
 
