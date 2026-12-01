@@ -1,0 +1,18 @@
+SELECT ?f ?sl (MIN(YEAR(?d)) AS ?ano) (MAX(?dur) AS ?duracao)
+  (GROUP_CONCAT(DISTINCT ?gL; separator="|") AS ?genero)
+  (GROUP_CONCAT(DISTINCT ?pL; separator="|") AS ?pais)
+  (GROUP_CONCAT(DISTINCT ?dirL; separator="|") AS ?diretor)
+  (COUNT(DISTINCT ?base) AS ?baseado) (COUNT(DISTINCT ?serie) AS ?franquia) (COUNT(DISTINCT ?oscar) AS ?oscarmf)
+WHERE {
+  ?f wdt:P31 wd:Q202866; wikibase:sitelinks ?sl. FILTER(?sl >= 55)
+  OPTIONAL { ?f wdt:P577 ?d. }
+  OPTIONAL { ?f wdt:P580 ?d. }
+  OPTIONAL { ?f wdt:P2047 ?dur. }
+  OPTIONAL { ?f wdt:P136 ?g. ?g rdfs:label ?gL. FILTER(LANG(?gL)="pt") }
+  OPTIONAL { ?f wdt:P495 ?p. ?p rdfs:label ?pL. FILTER(LANG(?pL)="pt") }
+  OPTIONAL { ?f wdt:P57 ?dir. ?dir rdfs:label ?dirL. FILTER(LANG(?dirL)="pt") }
+  OPTIONAL { ?f wdt:P144 ?base. }
+  OPTIONAL { ?f wdt:P179 ?serie. }
+  OPTIONAL { ?f wdt:P166 ?oscar. FILTER(?oscar = wd:Q102427) }
+}
+GROUP BY ?f ?sl ORDER BY DESC(?sl)

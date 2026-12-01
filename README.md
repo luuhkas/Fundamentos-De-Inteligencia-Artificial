@@ -21,6 +21,7 @@ Lucas Silva Maués - RA 2476878
 
 - [Trabalho 1 - Busca](Trabalho%201%20-%20Busca/) - agente em grafo com terrenos e recompensas: largura, profundidade, gulosa, A* e RMA*
 - [Trabalho 2 - Algoritmo Genético](Trabalho%202%20-%20Algoritmo%20Genetico/) - grade horária do 1º ao 4º período de CC com AG: 3 seleções x 3 cruzamentos, busca local (memético) e solver exato
+- [Trabalho 3 - Sistemas Especialistas](Trabalho%203%20-%20Sistemas%20Especialistas/) - dois sistemas especialistas no Expert Sinta (famosos e filmes), com base do Wikidata e ordem das perguntas por ID3
 
 ## Referência
 

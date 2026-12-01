@@ -1,0 +1,7129 @@
+{
+  "head" : {
+    "vars" : [ "f", "sl", "ano", "duracao", "genero", "pais", "diretor", "baseado", "franquia", "oscarmf" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q116957085"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "55"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2023"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "60"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2940339"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "50"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2012"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "programa infantil|telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "4"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q275260"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "38"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2001"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Jayme Monjardim"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "50"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26989383"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "36"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2016"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela|programa infantil"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "3"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26251293"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "35"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2016"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q790457"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "31"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2012"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "melodrama|drama|ficção investigativa|thriller|telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q727196"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "25"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1976"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Milton Gonçalves|Herval Rossano"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "60"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1247837"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "23"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1999"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Jayme Monjardim"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "65"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q22906081"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "22"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2016"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "César Charlone"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "49"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q734585"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2009"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1247383"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "20"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2000"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Ricardo Waddington"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q777650"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "18"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2012"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1262765"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "18"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2007"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Wolf Maya"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1972933"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "18"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2006"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Jayme Monjardim"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q748577"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "17"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2004"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "50"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10303705"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "16"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2014"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "comédia"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q629915"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "15"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2003"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2381238"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "15"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1997"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Ricardo Waddington"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3282356"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "15"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2011"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Jayme Monjardim"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9347799"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "15"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2013"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "programa infantil|telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13218023"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "15"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2013"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30133291"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "15"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2017"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q44782202"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "15"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2018"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q263344"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "14"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1996"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Luiz Fernando Carvalho"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2630218"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "14"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2003"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28917316"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "14"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2017"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Pedro Vasconcelos"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q467788"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "13"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2010"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Estados Unidos|Brasil|Colômbia"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Jayme Monjardim"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1247947"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "13"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1986"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10385058"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "13"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2011"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "comédia"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q60298381"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "13"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2019"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Marcos Figueiredo"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110388189"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "13"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2022"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q123312645"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "13"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2024"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama televisivo"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Vicente Amorim|Júlia Rezende"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q367189"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "12"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2003"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Jayme Monjardim"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1247400"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "12"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2005"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Jayme Monjardim"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2621256"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "12"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2005"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q21296891"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "12"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2015"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Luiz Henrique Rios|Thiago Teitelroit"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q281136"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2008"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Ricardo Waddington"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q484647"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2011"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Wolf Maya"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1972776"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1999"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Marcos Paulo"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1973147"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1988"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2091308"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1995"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2475229"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2003"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Ricardo Waddington"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2631798"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2001"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Marcos Paulo"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2870388"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2004"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3281725"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2009"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "11"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4322414"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1995"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19367400"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2015"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20735533"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2015"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Amora Mautner"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26821249"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2016"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama|telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q123488690"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2024"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125728414"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2024"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q331242"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1990"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Jayme Monjardim"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q331799"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2010"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q422534"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2006"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Wolf Maya"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q466801"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1993"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Wolf Maya"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1026493"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2012"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Marcos Schechtman"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1973119"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2002"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Luiz Fernando Carvalho"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2658075"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1995"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Ricardo Waddington"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2724289"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2010"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2997023"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2012"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3089306"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2009"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Jayme Monjardim"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18485582"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2001"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20061668"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2015"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama televisivo|telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30041175"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2018"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Marcos Prado (cineasta)|José Padilha"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q50891664"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2018"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q60041070"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2019"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q63860423"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2020"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "comédia de terror"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Cláudio Torres"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q108804334"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2021"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q480168"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1987"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "30"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q967301"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2005"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2658173"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1998"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3081972"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2011"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3287425"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2007"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6899886"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1976"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "série de comédia da televisão"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10297340"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2013"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17329432"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2014"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Rogério Gomes"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19683606"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2015"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40041836"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2017"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Jayme Monjardim"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40692600"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2017"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q59325888"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2019"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q67893979"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2020"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Marcelo Travesso"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q86740705"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2021"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "série televisiva de fantasia"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q105465688"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2022"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "comédia dramática"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q107352439"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2021"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q672363"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2008"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "humor|telejornal"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "30"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1972568"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1990"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Wolf Maya"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1972700"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1978"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "música disco|telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Daniel Filho"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "50"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2023051"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1998"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama histórico|Ficção política|romance"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Wolf Maya"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2167294"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2002"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "30"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2937894"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2009"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2962089"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2012"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3133871"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2009"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Ricardo Waddington"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3282447"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1994"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Gonzaga Blota"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3285998"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2007"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Luiz Henrique Rios"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10274699"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1995"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "série de comédia da televisão"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13581553"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2013"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15701480"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2014"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Jayme Monjardim"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15730186"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2013"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Amora Mautner"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19324454"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2015"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Jayme Monjardim"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23044970"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2016"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "romance|telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Luiz Fernando Carvalho"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29644763"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2018"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "comédia televisiva"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q51697863"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2018"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55449046"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2018"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q61749997"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2019"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "José Luiz Villamarim"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110710110"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2022"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "obra biográfica|filme documental"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Estados Unidos|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "164"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q120488127"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2023"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "soap opera"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Amora Mautner"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q138547072"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "8"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2026"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q484906"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1991"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama televisivo"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q723427"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2011"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1973076"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1999"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2030694"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1997"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2475025"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2008"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Rogério Gomes"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2484097"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2007"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "realidade"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2591483"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1973"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3139068"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2004"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3282041"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1988"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3283727"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1951"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "minissérie"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Wálter Forster"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3286413"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2007"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3457238"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2009"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "11"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5515934"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2012"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10260961"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "John Herbert"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10313728"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1989"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10336002"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2008"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10364496"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1985"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela|soap opera"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17053354"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2014"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18928894"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2014"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20656112"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2015"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "programa infantil|telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q21997697"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2016"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23468074"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2016"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Vinícius Coimbra"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "50"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q61896199"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2019"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Caíto Ortiz"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q84262198"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2020"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama televisivo"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "José Henrique Fonseca"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110153067"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2022"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Luiz Henrique Rios"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q112873578"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2022"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "50"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q113247967"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2022"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q115748489"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "7"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2023"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q389094"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2006"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q484933"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2011"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q727061"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2001"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q779039"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2010"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "série de comédia da televisão"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1260158"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2002"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Estados Unidos|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Wolf Maya"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1972519"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2012"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1972648"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1981"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1973029"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2011"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2481867"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3015603"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1981"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3212029"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1978"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Herval Rossano"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3220949"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1986"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3234215"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1998"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3282190"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2000"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3282420"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1990"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3282700"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1989"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3284230"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1979"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Daniel Filho"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3284305"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2007"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3285990"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2009"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Rogério Gomes"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4657469"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1997"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Marcos Paulo"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4849760"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2012"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5013504"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2012"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8191810"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1980"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Roberto Talma|Paulo Ubiratan"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9091145"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2000"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Wolf Maya"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10339152"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1996"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10390476"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2011"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15427621"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1996"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q21168990"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2015"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Rogério Gomes"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q24026508"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2016"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28147039"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2017"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q64447539"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2019"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65160815"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2020"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124054325"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "6"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2024"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "telenovela"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    } ]
+  }
+}

@@ -1,0 +1,3204 @@
+{
+  "head" : {
+    "vars" : [ "f", "sl", "ano", "duracao", "genero", "pais", "diretor", "baseado", "franquia", "oscarmf" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q220741"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "68"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2002"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "128"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme sobre crimes|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "França|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Kátia Lund|Fernando Meirelles"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q538266"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "44"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1959"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "107"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "romance|filme musical|filme de fantasia|comédia cinematográfica|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Itália|França|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Marcel Camus"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1215865"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "36"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1985"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "124"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "Filme carcerário|cinema LGBT|filme independente|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Estados Unidos|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Héctor Babenco"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q124262351"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "34"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2024"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "135"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "cinebiografia|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "França|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Walter Salles"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q282781"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "32"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2007"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "118"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme sobre crimes|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "José Padilha"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q132531438"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "30"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2025"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "160"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme de suspense|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Países Baixos|Alemanha|Brasil|França"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Kleber Mendonça Filho"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1054036"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "29"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1998"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "113"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "França|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Walter Salles"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q83103"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "29"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2007"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "62"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "cinema LGBT|filme pornográfico"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15485665"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "25"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2014"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "95"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "cinema LGBT|romance|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Daniel Ribeiro"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1482269"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "24"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1962"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "92"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Anselmo Duarte"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16736285"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "23"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2014"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "110"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "cinebiografia|filme documental"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Itália|França|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Juliano Salgado|Wim Wenders"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1653284"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "21"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2011"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "120"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama|romance"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Áustria|Reino Unido|Brasil|França"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Fernando Meirelles"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q688570"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "20"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2001"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "105"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "comédia cinematográfica|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "França|Brasil|Suíça"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Walter Salles"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q302842"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "20"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2009"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "105"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "romance|cinema LGBT|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Aluizio Abranches"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q142695"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "19"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2010"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "115"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme sobre crimes|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "José Padilha"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2280159"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "19"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2003"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "147"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "Filme carcerário|cinema LGBT|filme independente|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Itália|Brasil|Argentina"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Héctor Babenco"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1884859"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "18"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1964"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "125"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme sobre crimes|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Glauber Rocha"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q63246555"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "18"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2019"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "131"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme de ficção científica|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "França|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Kleber Mendonça Filho"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q64166529"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "16"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2019"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "139"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil|Alemanha"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Karim Aïnouz"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125422186"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "15"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2024"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "115"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama|cinema LGBT|filme de suspense"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Alemanha|França|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Karim Aïnouz"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q117006959"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "15"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2022"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "75"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme de aventura"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Alê Abreu"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4415170"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "15"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2007"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "77"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme infantil"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Paulo Munhoz"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18703886"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "15"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2015"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "112"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Anna Muylaert"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q736916"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "14"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1980"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "128"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme sobre crimes|cinema LGBT|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Héctor Babenco"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q77151"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "14"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2008"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "110"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme sobre crimes|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "França|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Bruno Barreto"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1692016"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "14"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2010"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "99"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme documental"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Reino Unido|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Lucy Walker"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23833608"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "14"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2015"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "145"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Kleber Mendonça Filho"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q78890887"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "14"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2020"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "95"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "comédia cinematográfica"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "César Rodrigues"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6549483"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "14"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1931"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "120"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme experimental|filme mudo|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Mário Peixoto"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16938850"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "14"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2014"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "106"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "cinema LGBT|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil|Alemanha"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Karim Aïnouz"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q137703"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "13"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1997"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "106"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme de suspense|filme de ação|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Estados Unidos|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Bruno Barreto"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1551080"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "13"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2000"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "106"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "romance|comédia dramática|comédia cinematográfica|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Andrucha Waddington"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2200689"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "13"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1976"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "120"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "comédia cinematográfica"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Bruno Barreto"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17040489"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "13"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2016"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "118"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "cinema LGBT|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Portugal|França|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "João Pedro Rodrigues"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1169080"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "12"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2006"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "104"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Cao Hamburger"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q135401"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "12"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2012"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "102"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "docudrama|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Cao Hamburger"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1219329"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "12"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2011"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "90"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "comédia dramática|comédia cinematográfica"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Selton Mello"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1675632"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "12"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1995"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "92"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "romance|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Fábio Barreto"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1848967"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "12"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1967"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "106"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Glauber Rocha"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1910645"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "12"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2007"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "110"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme sobre crimes|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Paulo Morelli"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2615028"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "12"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1971"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "84"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "comédia cinematográfica"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Nelson Pereira dos Santos"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q64436622"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "12"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2019"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "121"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme documental"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Petra Costa"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4415198"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "12"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2011"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "83"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme infantil"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Paulo Munhoz"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q474006"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1982"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "124"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Walter Hugo Khouri"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q535564"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1984"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "107"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "comédia cinematográfica|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Itália|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Tonino Cervi"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2435697"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1969"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "100"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "cinema western|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Glauber Rocha"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55272444"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2018"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "96"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "cinema LGBT|comédia dramática"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Portugal|França|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Gabriel Abrantes|Daniel Schmidt"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4711987"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "11"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2013"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "75"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "romance|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Luiz Bolognesi"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1576347"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1969"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "110"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "comédia cinematográfica"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Joaquim Pedro de Andrade"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1748666"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2012"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "111"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "romance|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Portugal|França|Brasil|Alemanha"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Miguel Gomes"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2116986"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2005"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "93"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Sérgio Machado"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2456024"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2008"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "113"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Daniela Thomas|Walter Salles"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q48671749"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2018"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "118"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "cinema LGBT|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Filipe Matzembacher|Marcio Reolon"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2941299"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1996"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "80"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme infantil|filme de ficção científica"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : ""
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3282983"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2000"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "104"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "comédia cinematográfica"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Guel Arraes"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3283322"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1979"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "105"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "comédia cinematográfica|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "França|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Cacá Diegues"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4729195"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1972"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "102"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "cinema LGBT|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Arnaldo Jabor"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q10339193"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "10"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2018"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "105"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Cacá Diegues"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1056233"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1953"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "105"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme de ação|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Lima Barreto"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q84022"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2000"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "95"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "comédia dramática|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Bruno Barreto"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2185100"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2007"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "113"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "comédia cinematográfica|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Itália|Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Marcos Jorge"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2192521"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1963"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "103"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Nelson Pereira dos Santos"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2698127"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1999"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "111"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme de fantasia|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Cacá Diegues"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q57464336"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2017"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "94"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "comédia cinematográfica|filme de animação"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Walbercy Ribas"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2885509"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1962"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "74"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Glauber Rocha"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3283192"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1985"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "96"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Suzana Amaral"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3283429"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1986"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "104"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "romance|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Arnaldo Jabor"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    }, {
+      "f" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4414346"
+      },
+      "sl" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "9"
+      },
+      "ano" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2012"
+      },
+      "duracao" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "131"
+      },
+      "genero" : {
+        "type" : "literal",
+        "value" : "filme de suspense|drama"
+      },
+      "pais" : {
+        "type" : "literal",
+        "value" : "Brasil"
+      },
+      "diretor" : {
+        "type" : "literal",
+        "value" : "Kleber Mendonça Filho"
+      },
+      "baseado" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "franquia" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      },
+      "oscarmf" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "0"
+      }
+    } ]
+  }
+}

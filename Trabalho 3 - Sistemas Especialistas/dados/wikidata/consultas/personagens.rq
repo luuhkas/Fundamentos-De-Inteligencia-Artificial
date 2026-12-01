@@ -1,0 +1,21 @@
+SELECT ?p ?pLabel ?sl
+  (GROUP_CONCAT(DISTINCT ?cabeloL; separator="|") AS ?cabelo)
+  (GROUP_CONCAT(DISTINCT ?olhosL; separator="|") AS ?olhos)
+  (GROUP_CONCAT(DISTINCT ?generoL; separator="|") AS ?genero)
+  (GROUP_CONCAT(DISTINCT ?tipoL; separator="|") AS ?tipo)
+  (GROUP_CONCAT(DISTINCT ?univL; separator="|") AS ?universo)
+  (GROUP_CONCAT(DISTINCT ?obraL; separator="|") AS ?obras)
+  (GROUP_CONCAT(DISTINCT ?ocupL; separator="|") AS ?ocupacao)
+WHERE {
+  ?p wdt:P1884 ?c; wikibase:sitelinks ?sl. FILTER(?sl >= 18)
+  ?p wdt:P31 ?t. ?t wdt:P279* wd:Q95074.
+  ?c rdfs:label ?cabeloL. FILTER(LANG(?cabeloL)="pt")
+  OPTIONAL { ?t rdfs:label ?tipoL. FILTER(LANG(?tipoL)="pt") }
+  OPTIONAL { ?p wdt:P1340 ?o. ?o rdfs:label ?olhosL. FILTER(LANG(?olhosL)="pt") }
+  OPTIONAL { ?p wdt:P21 ?g. ?g rdfs:label ?generoL. FILTER(LANG(?generoL)="pt") }
+  OPTIONAL { ?p wdt:P1080 ?u. ?u rdfs:label ?univL. FILTER(LANG(?univL)="pt") }
+  OPTIONAL { ?p wdt:P1441 ?ob. ?ob rdfs:label ?obraL. FILTER(LANG(?obraL)="pt") }
+  OPTIONAL { ?p wdt:P106 ?oc. ?oc rdfs:label ?ocupL. FILTER(LANG(?ocupL)="pt") }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "pt,en". }
+}
+GROUP BY ?p ?pLabel ?sl ORDER BY DESC(?sl)
